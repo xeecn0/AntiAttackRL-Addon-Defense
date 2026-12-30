@@ -1,0 +1,6 @@
+name: AntiAttackRL-Addon-Defense
+main: com.xeecn0.aatrl.addon.defense.DefenseAddon
+version: 1.0.0-phase1
+author: xeecn0
+depend: [AntiAttackRL, ProtocolLib]
+description: Modular defense extensions for AntiAttackRL
