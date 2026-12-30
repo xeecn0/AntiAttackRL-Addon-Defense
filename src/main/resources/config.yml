@@ -1,0 +1,12 @@
+# The authoritative module switch is stored in AntiAttackRL's global config.
+CPGModule:
+  enable: true
+  packet-window-click-guard: true
+  creative-slot-guard: false
+  rate-limit-window-click: true
+  max-window-clicks-per-second: 30
+  absolute-min-slot: -999
+  absolute-max-slot: 200
+  creative-min-slot: -1
+  creative-max-slot: 45
+  log-to-file: true
