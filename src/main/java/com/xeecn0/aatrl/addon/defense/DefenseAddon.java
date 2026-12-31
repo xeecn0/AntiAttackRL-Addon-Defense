@@ -14,6 +14,7 @@ public final class DefenseAddon extends JavaPlugin {
         config.setDefaultPath("CPGModule.enable", true);
         config.setDefaultPath("CPGModule.packet-window-click-guard", true);
         config.setDefaultPath("CPGModule.creative-slot-guard", false);
+        config.setDefaultPath("CPGModule.bukkit-inventory-event-guard", true);
         config.setDefaultPath("CPGModule.rate-limit-window-click", true);
         config.setDefaultPath("CPGModule.max-window-clicks-per-second", 30);
         config.setDefaultPath("CPGModule.absolute-min-slot", -999);
