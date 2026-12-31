@@ -1,3 +1,5 @@
+**最新版本：** [在此处下载最新版本 JAR](https://github.com/xeecn0/AntiAttackRL-Addon-Defense/releases/download/phase1-latest/AntiAttackRL-Addon-Defense-1.0.0-phase1.jar) · [查看 Release 页面](https://github.com/xeecn0/AntiAttackRL-Addon-Defense/releases/tag/phase1-latest)
+
 # AntiAttackRL Addon Defense
 
 A modular extension project for **AntiAttackRL**. This repository hosts additional defensive modules that integrate with the AntiAttackRL runtime rather than bundling or replacing the core plugin.
