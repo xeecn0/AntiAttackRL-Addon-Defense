@@ -2,7 +2,7 @@ plugins { id 'java' }
 group = 'com.xeecn0.aatrl.addon'
 version = '1.0.0-phase1'
 repositories { mavenCentral(); maven { url = 'https://repo.dmulloy2.net/repository/public/' }; maven { url = 'https://hub.spigotmc.org/nexus/content/repositories/snapshots/' } }
-dependencies { compileOnly 'org.spigotmc:spigot-api:1.12.2-R0.1-SNAPSHOT'; compileOnly 'com.comphenix.protocol:ProtocolLib:4.8.0'; compileOnly files('build/aatrl-api-stubs.jar') }
+dependencies { compileOnly('org.spigotmc:spigot-api:1.12.2-R0.1-SNAPSHOT') { transitive = false }; compileOnly('com.comphenix.protocol:ProtocolLib:4.8.0') { transitive = false }; compileOnly files('build/aatrl-api-stubs.jar') }
 java { sourceCompatibility = JavaVersion.VERSION_1_8; targetCompatibility = JavaVersion.VERSION_1_8; withSourcesJar() }
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
 jar { archiveBaseName = 'AntiAttackRL-Addon-Defense' }
