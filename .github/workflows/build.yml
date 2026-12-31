@@ -35,8 +35,13 @@ jobs:
         with:
           name: AntiAttackRL-Addon-Defense
           path: build/Release/*.jar
-      - name: Publish GitHub Release
-        if: startsWith(github.ref, 'refs/tags/v')
+      - name: Publish Phase 1 Release
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: softprops/action-gh-release@v2
         with:
+          tag_name: phase1-latest
+          target_commitish: main
+          name: Phase 1 Build
+          prerelease: true
+          make_latest: false
           files: build/Release/*.jar
