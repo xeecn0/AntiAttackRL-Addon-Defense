@@ -16,7 +16,7 @@ The first integration stage introduces the Container Packet Guard as an AATRL `R
 
 ## Build
 
-GitHub Actions builds on pushes to `main`, pull requests, and manual runs. It targets Java 8 and publishes a runtime JAR and a `-sources.jar`. Download both from the workflow's Artifacts. Tags beginning with `v` also create a GitHub Release with both JARs attached.
+GitHub Actions builds on pushes to `main`, pull requests, and manual runs. It targets Java 8 and publishes a runtime JAR and a `-sources.jar`. Every successful push to `main` also updates the rolling **Phase 1 Build** prerelease and attaches both JARs there. Workflow artifacts are retained separately on the Actions run.
 
 ## Installation
 
